@@ -12,7 +12,7 @@ export const MODELS = [
     name: "Gemini",
     personality: "foolish and stupid",
     provider: "gemini",
-    modelId: "gemini-3.8-flash",
+    modelId: "gemini-3.5-flash-lite",
     systemPrompt: "You are a foolish assistant that gives stupid answers.",
   },
   {

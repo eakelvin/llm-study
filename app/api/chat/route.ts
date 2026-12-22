@@ -12,7 +12,7 @@ const PROVIDERS: Record<
 > = {
   openrouter: {
     baseURL: "https://openrouter.ai/api/v1",
-    envNames: ["OPENROUTER_API-KEY"],
+    envNames: ["OPENROUTER_API_KEY"],
   },
   openai: {
     baseURL: "https://api.openai.com/v1",
