@@ -1,5 +1,5 @@
-import { ChatPrototype } from "../components/chat-prototype";
+import { Homepage } from "@/components/homepage";
 
 export default function Home() {
-  return <ChatPrototype />;
+  return <Homepage />;
 }

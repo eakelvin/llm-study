@@ -4,15 +4,6 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
-  async redirects() {
-    return [
-      {
-        source: "/",
-        destination: "/chat-completion",
-        permanent: false,
-      },
-    ];
-  },
   turbopack: {
     rules: {
       "*.css": {
